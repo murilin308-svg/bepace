@@ -7,9 +7,9 @@ import { useCollection } from "@/lib/db";
 export const Route = createFileRoute("/_authenticated/cartoes")({
   head: () => ({
     meta: [
-      { title: "Cartões — BEPACE" },
-      { name: "description", content: "Cartões, limites, faturas e gastos por categoria no BEPACE." },
-      { property: "og:title", content: "Cartões — BEPACE" },
+      { title: "Cartões — MP97" },
+      { name: "description", content: "Cartões, limites, faturas e gastos por categoria no MP97." },
+      { property: "og:title", content: "Cartões — MP97" },
       { property: "og:description", content: "Cartões, limites, faturas e gastos por categoria." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

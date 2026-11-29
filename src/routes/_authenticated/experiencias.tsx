@@ -5,9 +5,9 @@ import { ModuleBoard } from "@/components/life/module-page";
 export const Route = createFileRoute("/_authenticated/experiencias")({
   head: () => ({
     meta: [
-      { title: "Experiências — BEPACE" },
+      { title: "Experiências — MP97" },
       { name: "description", content: "Experiências que você quer viver, com prazo, status e anotações." },
-      { property: "og:title", content: "Experiências — BEPACE" },
+      { property: "og:title", content: "Experiências — MP97" },
       { property: "og:description", content: "Experiências que você quer viver, com prazo, status e anotações." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

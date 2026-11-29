@@ -6,9 +6,9 @@ import { useCreate } from "@/lib/db";
 export const Route = createFileRoute("/_authenticated/treinos")({
   head: () => ({
     meta: [
-      { title: "Treinos — BEPACE" },
-      { name: "description", content: "Treinos, desempenho, cargas e metas esportivas no BEPACE." },
-      { property: "og:title", content: "Treinos — BEPACE" },
+      { title: "Treinos — MP97" },
+      { name: "description", content: "Treinos, desempenho, cargas e metas esportivas no MP97." },
+      { property: "og:title", content: "Treinos — MP97" },
       { property: "og:description", content: "Planeje a semana de treino e registre a evolução." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

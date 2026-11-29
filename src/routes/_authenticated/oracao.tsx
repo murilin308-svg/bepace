@@ -7,9 +7,9 @@ import { PRAYER_CATEGORIES, PRAYER_LIBRARY } from "@/lib/prayer-library";
 export const Route = createFileRoute("/_authenticated/oracao")({
   head: () => ({
     meta: [
-      { title: "Oração — BEPACE" },
-      { name: "description", content: "Biblioteca de orações, pedidos e histórico espiritual no BEPACE." },
-      { property: "og:title", content: "Oração — BEPACE" },
+      { title: "Oração — MP97" },
+      { name: "description", content: "Biblioteca de orações, pedidos e histórico espiritual no MP97." },
+      { property: "og:title", content: "Oração — MP97" },
       { property: "og:description", content: "Fortaleça seus hábitos espirituais com clareza e constância." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

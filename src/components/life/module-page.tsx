@@ -22,7 +22,7 @@ export type ModuleField =
 type Row = Record<string, any>;
 
 /**
- * Módulo editável genérico do BEPACE.
+ * Módulo editável genérico do MP97.
  * Tudo o que aparece na tela é um campo clicável — salva ao sair do campo.
  */
 export function ModuleBoard({

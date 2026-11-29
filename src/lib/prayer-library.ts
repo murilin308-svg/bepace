@@ -1,5 +1,5 @@
 /**
- * Biblioteca de orações do BEPACE — usada no painel inicial e na tela de Oração.
+ * Biblioteca de orações do MP97 — usada no painel inicial e na tela de Oração.
  */
 export const PRAYER_CATEGORIES = [
   "Gratidão",

@@ -7,13 +7,13 @@ import { useCollection, useProfile, useUpdateProfile } from "@/lib/db";
 export const Route = createFileRoute("/_authenticated/profile")({
   head: () => ({
     meta: [
-      { title: "Perfil — BEPACE" },
+      { title: "Perfil — MP97" },
       {
         name: "description",
         content:
-          "Seus dados, sua jornada e o progresso dos seus objetivos dentro do BEPACE.",
+          "Seus dados, sua jornada e o progresso dos seus objetivos dentro do MP97.",
       },
-      { property: "og:title", content: "Perfil — BEPACE" },
+      { property: "og:title", content: "Perfil — MP97" },
       { property: "og:description", content: "A visão de longo prazo da sua evolução." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -55,7 +55,7 @@ function ProfilePage() {
       <PageHeader
         eyebrow="Perfil"
         title={name}
-        description={`No BEPACE desde ${since}`}
+        description={`No MP97 desde ${since}`}
       />
 
       <div className="grid gap-4 lg:grid-cols-12">

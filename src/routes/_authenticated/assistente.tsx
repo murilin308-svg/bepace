@@ -25,13 +25,13 @@ import logo from "@/assets/life-os-logo.jpg.asset.json";
 export const Route = createFileRoute("/_authenticated/assistente")({
   head: () => ({
     meta: [
-      { title: "Assistente IA — BEPACE" },
+      { title: "Assistente IA — MP97" },
       {
         name: "description",
-        content: "Converse com a inteligência do BEPACE e organize sua vida por texto.",
+        content: "Converse com a inteligência do MP97 e organize sua vida por texto.",
       },
-      { property: "og:title", content: "Assistente IA — BEPACE" },
-      { property: "og:description", content: "Converse com a inteligência do BEPACE." },
+      { property: "og:title", content: "Assistente IA — MP97" },
+      { property: "og:description", content: "Converse com a inteligência do MP97." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -122,7 +122,7 @@ function AssistentePage() {
                 icon={
                   <img
                     src={logo.url}
-                    alt="BEPACE"
+                    alt="MP97"
                     className="h-12 w-12 rounded-full object-cover"
                   />
                 }
@@ -174,7 +174,7 @@ function AssistentePage() {
             <PromptInputTextarea
               ref={textareaRef}
               autoFocus
-              placeholder="Escreva para o BEPACE…"
+              placeholder="Escreva para o MP97…"
             />
             <PromptInputFooter className="justify-end">
               <PromptInputSubmit status={status} disabled={busy} />

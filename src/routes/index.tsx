@@ -5,12 +5,12 @@ export const Route = createFileRoute("/")({
   ssr: false,
   head: () => ({
     meta: [
-      { title: "BEPACE" },
+      { title: "MP97" },
       {
         name: "description",
-        content: "BEPACE — seu sistema operacional pessoal. Entre para acessar seu painel.",
+        content: "MP97 — seu sistema operacional pessoal. Entre para acessar seu painel.",
       },
-      { property: "og:title", content: "BEPACE" },
+      { property: "og:title", content: "MP97" },
       {
         property: "og:description",
         content: "Seu sistema operacional pessoal: oração, agenda, estudos, finanças e evolução.",

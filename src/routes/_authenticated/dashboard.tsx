@@ -27,13 +27,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/_authenticated/dashboard")({
   head: () => ({
     meta: [
-      { title: "Dashboard — BEPACE" },
+      { title: "Dashboard — MP97" },
       {
         name: "description",
         content:
           "Comece o dia com oração e veja agenda, afazeres, treinos e estudos em uma única tela.",
       },
-      { property: "og:title", content: "Dashboard — BEPACE" },
+      { property: "og:title", content: "Dashboard — MP97" },
       {
         property: "og:description",
         content: "Oração, compromissos, treinos e estudos do seu dia em uma só tela.",
@@ -674,7 +674,7 @@ function Dashboard() {
       <div className="grid gap-4 lg:grid-cols-12">
         <Panel className="lg:col-span-5" delay={0.04}>
           <PanelHead
-            title="Índice BEPACE"
+            title="Índice MP97"
             hint="Média dos cinco pilares"
             action={
               <span className="text-2xl font-semibold tabular-nums tracking-tight">{indice}</span>

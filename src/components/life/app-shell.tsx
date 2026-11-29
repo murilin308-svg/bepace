@@ -111,11 +111,11 @@ function SidebarBody({
     <div className="flex h-full flex-col">
       <div className={cn("flex items-center gap-3 px-5 pt-6 pb-7", collapsed && "px-4")}>
         <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-accent-orange text-[13px] font-bold text-black">
-          B
+          M
         </span>
         {!collapsed ? (
           <div className="min-w-0">
-            <p className="truncate text-sm font-semibold tracking-tight">BEPACE</p>
+            <p className="truncate text-sm font-semibold tracking-tight">MP97</p>
             <p className="truncate text-[11px] text-muted-foreground">
               Organização em um só lugar
             </p>
@@ -143,7 +143,7 @@ function SidebarBody({
           {!collapsed ? (
             <span className="min-w-0">
               <span className="block truncate text-xs font-medium">{name}</span>
-              <span className="block truncate text-[11px] text-muted-foreground">Índice BEPACE</span>
+              <span className="block truncate text-[11px] text-muted-foreground">Índice MP97</span>
             </span>
           ) : null}
         </Link>

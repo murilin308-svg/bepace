@@ -11,12 +11,12 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/_authenticated/settings")({
   head: () => ({
     meta: [
-      { title: "Configurações — BEPACE" },
+      { title: "Configurações — MP97" },
       {
         name: "description",
-        content: "Perfil, preferências, integrações, notificações, tema e segurança do BEPACE.",
+        content: "Perfil, preferências, integrações, notificações, tema e segurança do MP97.",
       },
-      { property: "og:title", content: "Configurações — BEPACE" },
+      { property: "og:title", content: "Configurações — MP97" },
       { property: "og:description", content: "Perfil, preferências, integrações e segurança." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -96,7 +96,7 @@ function SettingsPage() {
       <PageHeader
         eyebrow="Configurações"
         title="Como o sistema se comporta"
-        description="O escuro é a experiência principal do BEPACE. Todo o resto é opcional."
+        description="O escuro é a experiência principal do MP97. Todo o resto é opcional."
       />
 
       <div className="grid gap-4 lg:grid-cols-12">

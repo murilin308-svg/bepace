@@ -8,14 +8,14 @@ import { lovable } from "@/integrations/lovable/index";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Login — BEPACE" },
+      { title: "Login — MP97" },
       {
         name: "description",
         content:
-          "Entre no BEPACE e organize sua agenda, orações, estudos e objetivos.",
+          "Entre no MP97 e organize sua agenda, orações, estudos e objetivos.",
       },
-      { property: "og:title", content: "Login — BEPACE" },
-      { property: "og:description", content: "Entre no BEPACE para acompanhar seu dia e seus objetivos." },
+      { property: "og:title", content: "Login — MP97" },
+      { property: "og:description", content: "Entre no MP97 para acompanhar seu dia e seus objetivos." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -69,7 +69,7 @@ function AuthPage() {
         }
         setMessage({
           kind: "info",
-          text: "Conta criada. Confirme o e-mail que enviamos para entrar no BEPACE.",
+          text: "Conta criada. Confirme o e-mail que enviamos para entrar no MP97.",
         });
         return;
       }
@@ -113,8 +113,8 @@ function AuthPage() {
   return (
     <main className="auth-stage bg-background text-foreground">
       <div className="auth-layout">
-        <section className="auth-identity" aria-label="BEPACE">
-          <span className="text-lg font-semibold">BEPACE</span>
+        <section className="auth-identity" aria-label="MP97">
+          <span className="text-lg font-semibold">MP97</span>
           <div className="auth-emblem" aria-hidden="true">
             <svg viewBox="0 0 200 200" fill="none" className="h-full w-full">
               <g stroke="currentColor" strokeWidth="6" strokeLinecap="square">
@@ -123,7 +123,7 @@ function AuthPage() {
               </g>
             </svg>
           </div>
-          <span className="text-[10px] text-muted-foreground">© BEPACE. Todos os direitos reservados.</span>
+          <span className="text-[10px] text-muted-foreground">© MP97. Todos os direitos reservados.</span>
         </section>
 
         <section className="auth-panel bg-surface-1" aria-labelledby="login-title">

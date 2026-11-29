@@ -5,9 +5,9 @@ import { ModuleBoard } from "@/components/life/module-page";
 export const Route = createFileRoute("/_authenticated/visao")({
   head: () => ({
     meta: [
-      { title: "Visão de Futuro — BEPACE" },
-      { name: "description", content: "Seu mural de metas e sonhos por categoria no BEPACE." },
-      { property: "og:title", content: "Visão de Futuro — BEPACE" },
+      { title: "Visão de Futuro — MP97" },
+      { name: "description", content: "Seu mural de metas e sonhos por categoria no MP97." },
+      { property: "og:title", content: "Visão de Futuro — MP97" },
       { property: "og:description", content: "Mural de metas, sonhos e prazos por categoria." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

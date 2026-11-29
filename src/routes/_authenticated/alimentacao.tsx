@@ -7,9 +7,9 @@ import { useCollection, useCreate } from "@/lib/db";
 export const Route = createFileRoute("/_authenticated/alimentacao")({
   head: () => ({
     meta: [
-      { title: "Alimentação — BEPACE" },
-      { name: "description", content: "Plano alimentar, calorias, água, peso e medidas no BEPACE." },
-      { property: "og:title", content: "Alimentação — BEPACE" },
+      { title: "Alimentação — MP97" },
+      { name: "description", content: "Plano alimentar, calorias, água, peso e medidas no MP97." },
+      { property: "og:title", content: "Alimentação — MP97" },
       { property: "og:description", content: "Monte seu plano e acompanhe a evolução do corpo." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

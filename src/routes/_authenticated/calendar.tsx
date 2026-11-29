@@ -9,14 +9,14 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/_authenticated/calendar")({
   head: () => ({
     meta: [
-      { title: "Calendário — BEPACE" },
+      { title: "Calendário — MP97" },
       {
         name: "description",
         content:
           "Sua semana em um calendário limpo, com categorias pessoal, profissional, estudos e saúde.",
       },
-      { property: "og:title", content: "Calendário — BEPACE" },
-      { property: "og:description", content: "Planeje a semana com clareza no BEPACE." },
+      { property: "og:title", content: "Calendário — MP97" },
+      { property: "og:description", content: "Planeje a semana com clareza no MP97." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

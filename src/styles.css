@@ -73,7 +73,7 @@
 .dark {
   --radius: 1.1rem;
 
-  /* BEPACE — fundo preto #0A0A0A com camadas de cinza */
+  /* MP97 — fundo preto #0A0A0A com camadas de cinza */
   --background: oklch(0.145 0 0);
   --surface-0: oklch(0.145 0 0);
   --surface-1: oklch(0.185 0 0);
