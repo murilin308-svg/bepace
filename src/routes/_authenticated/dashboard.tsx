@@ -336,7 +336,7 @@ function Dashboard() {
             </Link>
           }
         />
-        <div className="grid gap-8 border-t border-hairline px-6 py-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+        <div className="grid grid-cols-1 gap-8 border-t border-hairline px-6 py-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
           <div>
             <QuickAdd
               placeholder="Escreva sua oração de agora…"
