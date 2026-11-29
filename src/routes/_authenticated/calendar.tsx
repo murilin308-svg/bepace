@@ -32,7 +32,7 @@ const HOURS = Array.from({ length: 16 }, (_, i) => i + 6);
 const CATEGORIES = ["Pessoal", "Profissional", "Estudos", "Saúde"] as const;
 
 const catStyle: Record<string, string> = {
-  Saúde: "bg-accent-orange/15 border-accent-orange/40",
+  Saúde: "bg-highlight/15 border-highlight/40",
   Profissional: "bg-surface-3 border-border",
   Estudos: "bg-surface-3 border-border",
   Pessoal: "bg-surface-3 border-border",
@@ -87,7 +87,7 @@ function CalendarPage() {
             onChange={(e) => setForm({ ...form, title: e.target.value })}
             onKeyDown={(e) => e.key === "Enter" && add()}
             placeholder="Ex.: Reunião de equipe"
-            className="rounded-lg border border-hairline bg-surface-2 px-3 py-2 text-sm outline-none placeholder:text-muted-foreground focus:border-accent-orange/40"
+            className="rounded-lg border border-hairline bg-surface-2 px-3 py-2 text-sm outline-none placeholder:text-muted-foreground focus:border-highlight/40"
           />
           <select
             value={form.day}
@@ -135,7 +135,7 @@ function CalendarPage() {
           </select>
           <button
             onClick={add}
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent-orange px-4 py-2 text-xs font-semibold text-black transition-opacity hover:opacity-90"
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-highlight px-4 py-2 text-xs font-semibold text-primary-foreground transition-opacity hover:opacity-90"
           >
             <Plus className="h-3.5 w-3.5" /> Adicionar
           </button>
@@ -150,7 +150,7 @@ function CalendarPage() {
             className={cn(
               "rounded-full border px-3 py-1.5 text-[11px] transition-colors",
               filter === c
-                ? "border-accent-orange/40 bg-accent-orange/10 text-accent-orange"
+                ? "border-highlight/40 bg-highlight/10 text-highlight"
                 : "border-hairline bg-surface-1 text-muted-foreground hover:text-foreground",
             )}
           >

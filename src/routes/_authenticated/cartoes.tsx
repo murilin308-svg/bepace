@@ -66,7 +66,7 @@ function Summary() {
           <p className="eyebrow">Limite usado</p>
           <p
             className="mt-1 text-2xl font-semibold tracking-tight"
-            style={{ color: "var(--accent-orange)" }}
+            style={{ color: "var(--highlight)" }}
           >
             {used.toFixed(0)}%
           </p>
@@ -76,7 +76,7 @@ function Summary() {
         <div className="h-1.5 overflow-hidden rounded-full bg-surface-2">
           <div
             className="h-full rounded-full"
-            style={{ width: `${Math.min(used, 100)}%`, background: "var(--accent-orange)" }}
+            style={{ width: `${Math.min(used, 100)}%`, background: "var(--highlight)" }}
           />
         </div>
       </div>

@@ -77,7 +77,7 @@ function NavList({
               )}
             >
               {active ? (
-                <span className="absolute top-1/2 left-0 h-4 w-[2px] -translate-y-1/2 rounded-full bg-accent-orange" />
+                <span className="absolute top-1/2 left-0 h-4 w-[2px] -translate-y-1/2 rounded-full bg-highlight" />
               ) : null}
               <item.icon className="h-[17px] w-[17px] shrink-0" strokeWidth={1.6} />
               {!collapsed ? <span className="truncate">{item.label}</span> : null}
@@ -110,7 +110,7 @@ function SidebarBody({
   return (
     <div className="flex h-full flex-col">
       <div className={cn("flex items-center gap-3 px-5 pt-6 pb-7", collapsed && "px-4")}>
-        <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-accent-orange text-[13px] font-bold text-black">
+        <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-highlight text-[13px] font-bold text-primary-foreground">
           M
         </span>
         {!collapsed ? (
@@ -188,7 +188,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setMobileOpen(false)}
-              className="fixed inset-0 z-40 bg-black/70 lg:hidden"
+              className="fixed inset-0 z-40 bg-overlay/70 lg:hidden"
             />
             <motion.aside
               initial={{ x: "-100%" }}
@@ -245,7 +245,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
           <div className="flex items-center gap-2">
             <span className="hidden items-center gap-2 rounded-full border border-hairline bg-surface-1 px-3 py-1.5 text-[11px] text-muted-foreground sm:flex">
-              <Sparkles className="h-3 w-3 text-accent-orange" />
+              <Sparkles className="h-3 w-3 text-highlight" />
               Semana em ritmo
             </span>
             <button

@@ -244,7 +244,7 @@ function Story({ a, big, showImage, onImageError, onSave }: { a: NewsArticle; bi
         <span className="font-semibold text-foreground/80">{a.source}</span>
         <span>{fmtDate(a.date)}</span>
         <a href={a.link} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">Ler original ↗</a>
-        <Button variant="ghost" onClick={() => onSave(a)} className="h-auto rounded-none p-0 text-[10.5px] uppercase tracking-wider hover:bg-transparent hover:text-accent-orange">Salvar</Button>
+        <Button variant="ghost" onClick={() => onSave(a)} className="h-auto rounded-none p-0 text-[10.5px] uppercase tracking-wider hover:bg-transparent hover:text-highlight">Salvar</Button>
       </div>
     </div>
   );

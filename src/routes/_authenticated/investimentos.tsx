@@ -56,7 +56,7 @@ function Summary() {
           <p className="eyebrow">Rentabilidade média</p>
           <p
             className="mt-1 text-2xl font-semibold tracking-tight"
-            style={{ color: weighted < 0 ? "var(--danger, #F04438)" : "var(--accent-orange)" }}
+            style={{ color: weighted < 0 ? "var(--destructive)" : "var(--highlight)" }}
           >
             {weighted.toFixed(2)}%
           </p>
@@ -86,7 +86,7 @@ function Summary() {
                 <div className="h-1.5 overflow-hidden rounded-full bg-surface-2">
                   <div
                     className="h-full rounded-full"
-                    style={{ width: `${pct}%`, background: "var(--accent-orange)" }}
+                    style={{ width: `${pct}%`, background: "var(--highlight)" }}
                   />
                 </div>
               </div>

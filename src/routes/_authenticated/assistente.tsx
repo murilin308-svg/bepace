@@ -134,7 +134,7 @@ function AssistentePage() {
                     <button
                       key={s}
                       onClick={() => send(s)}
-                      className="rounded-full border border-hairline bg-surface-2/60 px-3 py-1.5 text-[11px] text-muted-foreground transition-colors hover:border-accent-orange/40 hover:text-foreground"
+                      className="rounded-full border border-hairline bg-surface-2/60 px-3 py-1.5 text-[11px] text-muted-foreground transition-colors hover:border-highlight/40 hover:text-foreground"
                     >
                       {s}
                     </button>

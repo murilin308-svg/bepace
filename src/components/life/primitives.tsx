@@ -101,7 +101,7 @@ export function Tag({ children, accent }: { children: ReactNode; accent?: boolea
       className={cn(
         "inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-medium",
         accent
-          ? "border-accent-orange/35 text-accent-orange"
+          ? "border-highlight/35 text-highlight"
           : "border-border bg-surface-2 text-muted-foreground",
       )}
     >
@@ -117,7 +117,7 @@ export function Progress({ value, accent = true }: { value: number; accent?: boo
         initial={{ width: 0 }}
         animate={{ width: `${value}%` }}
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-        className={cn("h-full rounded-full", accent ? "bg-accent-orange" : "bg-foreground/70")}
+        className={cn("h-full rounded-full", accent ? "bg-highlight" : "bg-foreground/70")}
       />
     </div>
   );
@@ -138,7 +138,7 @@ export function ScoreRing({ value, size = 168 }: { value: number; size?: number 
           strokeWidth={stroke}
           strokeLinecap="round"
           fill="none"
-          className="stroke-accent-orange"
+          className="stroke-highlight"
           initial={{ strokeDashoffset: c }}
           animate={{ strokeDashoffset: c - (c * value) / 100 }}
           transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
@@ -172,7 +172,7 @@ export function Sparkline({ data, height = 48 }: { data: number[]; height?: numb
         fill="none"
         strokeWidth={1.5}
         vectorEffect="non-scaling-stroke"
-        className="stroke-accent-orange"
+        className="stroke-highlight"
         initial={{ pathLength: 0 }}
         animate={{ pathLength: 1 }}
         transition={{ duration: 1, ease: "easeOut" }}

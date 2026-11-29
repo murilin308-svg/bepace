@@ -62,13 +62,13 @@ function Toggle({ on }: { on?: boolean }) {
       aria-pressed={value}
       className={cn(
         "relative h-6 w-11 rounded-full border transition-colors",
-        value ? "border-accent-orange bg-accent-orange" : "border-border bg-surface-3",
+        value ? "border-highlight bg-highlight" : "border-border bg-surface-3",
       )}
     >
       <span
         className={cn(
           "absolute top-0.5 rounded-full transition-all",
-          value ? "left-[22px] bg-black" : "left-0.5 bg-foreground/70",
+          value ? "left-[22px] bg-primary-foreground" : "left-0.5 bg-foreground/70",
         )}
         style={{ height: 18, width: 18 }}
       />
@@ -116,7 +116,7 @@ function SettingsPage() {
                   >
                     <span>{s}</span>
                     {section === s ? (
-                      <span className="h-1.5 w-1.5 rounded-full bg-accent-orange" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-highlight" />
                     ) : null}
                   </button>
                 </li>
@@ -208,7 +208,7 @@ function SettingsPage() {
                         className={cn(
                           "rounded-xl border p-4 text-left transition-colors",
                           theme === t
-                            ? "border-accent-orange/40 bg-accent-orange/8"
+                            ? "border-highlight/40 bg-highlight/8"
                             : "border-hairline bg-surface-2 hover:border-border",
                         )}
                       >
@@ -230,7 +230,7 @@ function SettingsPage() {
                 </div>
                 <Row title="Menos animações" hint="Transições mais discretas" control={<Toggle />} />
                 <Row title="Modo compacto" hint="Cards e espaçamentos menores" control={<Toggle />} />
-                <Row title="Cor de destaque" hint="Laranja, usado com parcimônia" control={<Tag accent>Laranja</Tag>} />
+                <Row title="Cor de destaque" hint="Branco e cinza" control={<Tag accent>Neutro</Tag>} />
               </>
             ) : null}
 

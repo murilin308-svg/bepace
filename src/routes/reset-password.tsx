@@ -64,12 +64,12 @@ function ResetPasswordPage() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"
-              className="mt-2 w-full rounded-xl border border-border bg-[oklch(0.135_0_0)] px-3.5 py-3 text-sm outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-accent-orange/60"
+              className="mt-2 w-full rounded-xl border border-border bg-[oklch(0.135_0_0)] px-3.5 py-3 text-sm outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-highlight/60"
             />
           </label>
 
           {error ? (
-            <p className="rounded-xl border border-red-500/30 bg-red-500/10 px-3 py-2 text-[11px] text-red-300">
+            <p className="rounded-xl border border-destructive/30 bg-destructive/10 px-3 py-2 text-[11px] text-destructive">
               {error}
             </p>
           ) : null}
@@ -77,7 +77,7 @@ function ResetPasswordPage() {
           <button
             type="submit"
             disabled={loading}
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-accent-orange py-3 text-xs font-semibold text-black transition-opacity hover:opacity-90 disabled:opacity-60"
+            className="flex w-full items-center justify-center gap-2 rounded-xl bg-highlight py-3 text-xs font-semibold text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-60"
           >
             {loading ? (
               <Loader2 className="h-3.5 w-3.5 animate-spin" />

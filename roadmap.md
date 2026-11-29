@@ -1,7 +1,7 @@
 # MP97 — roadmap
 
 ## Parte 1 (em andamento)
-- [x] Identidade visual: Poppins, laranja #FF7A00, preto #171717, cinzas, cores de feedback
+- [x] Identidade visual: Poppins, preto #0A0A0A, branco e cinza, cartões translúcidos
 - [x] Banco de dados: tabelas de todos os módulos com RLS
 - [x] Menu lateral com os 14 módulos
 - [x] Componente genérico de módulo editável (CRUD inline)
@@ -45,3 +45,5 @@
 
 ## Marca
 - [x] Nome atualizado para MP97 nas telas, títulos, jornal e assistente, preservando contas e histórico
+
+- [x] Detalhes laranjas removidos e superfícies translúcidas aplicadas ao aplicativo

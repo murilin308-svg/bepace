@@ -94,7 +94,7 @@ export function ModuleBoard({
               className={cn(
                 "rounded-full border px-3 py-1.5 text-[11px] transition-colors",
                 filter === o
-                  ? "border-accent-orange/40 bg-accent-orange/10 text-accent-orange"
+                  ? "border-highlight/40 bg-highlight/10 text-highlight"
                   : "border-hairline bg-surface-1 text-muted-foreground hover:text-foreground",
               )}
             >
@@ -151,7 +151,7 @@ export function ModuleBoard({
                           type="checkbox"
                           checked={Boolean(row[f.key])}
                           onChange={(e) => set(row['id'], f.key, e.target.checked)}
-                          className="h-3.5 w-3.5 accent-[var(--accent-orange)]"
+                          className="h-3.5 w-3.5 accent-[var(--highlight)]"
                         />
                         {f.label}
                       </label>
@@ -229,7 +229,7 @@ export function LibraryPicker({
           <button
             key={it.label}
             onClick={() => onPick(it.values)}
-            className="rounded-full border border-hairline bg-surface-2/60 px-3 py-1.5 text-[11px] text-muted-foreground transition-colors hover:border-accent-orange/40 hover:text-foreground"
+            className="rounded-full border border-hairline bg-surface-2/60 px-3 py-1.5 text-[11px] text-muted-foreground transition-colors hover:border-highlight/40 hover:text-foreground"
           >
             + {it.label}
           </button>

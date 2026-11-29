@@ -32,7 +32,7 @@ export function EditText({
 
   const base = cn(
     "w-full rounded-lg border border-transparent bg-transparent px-2 py-1 -mx-2 text-sm outline-none transition-colors",
-    "hover:border-hairline hover:bg-surface-2/60 focus:border-accent-orange/50 focus:bg-surface-2",
+    "hover:border-hairline hover:bg-surface-2/60 focus:border-highlight/50 focus:bg-surface-2",
     "placeholder:text-muted-foreground",
     className,
   );
@@ -107,7 +107,7 @@ export function EditNumber({
         }}
         className={cn(
           "w-12 rounded-lg border border-transparent bg-transparent px-1.5 py-1 text-right text-xs tabular-nums outline-none transition-colors",
-          "hover:border-hairline hover:bg-surface-2/60 focus:border-accent-orange/50 focus:bg-surface-2",
+          "hover:border-hairline hover:bg-surface-2/60 focus:border-highlight/50 focus:bg-surface-2",
           className,
         )}
       />
@@ -133,12 +133,12 @@ export function EditSelect({
       onChange={(e) => onCommit(e.target.value)}
       className={cn(
         "cursor-pointer appearance-none rounded-lg border border-transparent bg-transparent px-2 py-1 text-[11px] text-muted-foreground outline-none transition-colors",
-        "hover:border-hairline hover:bg-surface-2/60 focus:border-accent-orange/50",
+        "hover:border-hairline hover:bg-surface-2/60 focus:border-highlight/50",
         className,
       )}
     >
       {options.map((o) => (
-        <option key={o} value={o} className="bg-surface-2 text-foreground">
+        <option key={o} value={o} className="bg-popover text-popover-foreground">
           {o}
         </option>
       ))}
@@ -162,7 +162,7 @@ export function DeleteButton({
           onDelete();
         }}
         aria-label={`Confirm ${label}`}
-        className="grid h-7 w-7 place-items-center rounded-lg bg-accent-orange text-black"
+        className="grid h-7 w-7 place-items-center rounded-lg bg-highlight text-primary-foreground"
       >
         <Check className="h-3.5 w-3.5" />
       </button>
@@ -221,7 +221,7 @@ export function AddRow({
       <button
         onClick={submit}
         disabled={!value.trim()}
-        className="shrink-0 rounded-lg border border-hairline px-2.5 py-1.5 text-[11px] text-muted-foreground transition-colors hover:border-accent-orange/40 hover:text-foreground disabled:opacity-40"
+        className="shrink-0 rounded-lg border border-hairline px-2.5 py-1.5 text-[11px] text-muted-foreground transition-colors hover:border-highlight/40 hover:text-foreground disabled:opacity-40"
       >
         {cta}
       </button>
@@ -251,7 +251,7 @@ export function ActionButton({
       className={cn(
         "inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-semibold transition-opacity disabled:opacity-50",
         variant === "accent"
-          ? "bg-accent-orange text-black hover:opacity-90"
+          ? "bg-highlight text-primary-foreground hover:opacity-90"
           : "border border-hairline bg-surface-1 font-medium text-muted-foreground hover:text-foreground",
       )}
     >

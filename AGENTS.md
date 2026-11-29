@@ -13,3 +13,5 @@
 - Keep authentication presentation in the existing auth route and scoped auth CSS, preserving its sign-in, signup, and recovery handlers when restyling so visual changes do not alter account behavior.
 
 - Preserve existing persistence keys and internal chat IDs when renaming the brand; presentation changes must not discard saved conversations.
+
+- Define translucent surfaces and highlight colors in global semantic tokens; use shared layer utilities for card blur so all modules follow the same theme.
