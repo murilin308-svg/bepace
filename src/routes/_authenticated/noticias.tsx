@@ -13,9 +13,9 @@ import { getNews, type NewsArticle } from "@/lib/news.functions";
 export const Route = createFileRoute("/_authenticated/noticias")({
   head: () => ({
     meta: [
-      { title: "The MP97 News — Notícias do mundo" },
-      { name: "description", content: "The MP97 News: notícias do mundo em português, organizadas por tema, com fotos e fontes originais." },
-      { property: "og:title", content: "The MP97 News — Notícias do mundo" },
+      { title: "The 97 News — Notícias do mundo" },
+      { name: "description", content: "The 97 News: notícias do mundo em português, organizadas por tema, com fotos e fontes originais." },
+      { property: "og:title", content: "The 97 News — Notícias do mundo" },
       { property: "og:description", content: "Notícias do mundo em português, organizadas por tema, com fotos e fontes originais." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -137,7 +137,7 @@ function NoticiasPage() {
             <span>Edição em português</span>
           </div>
           <h1 className={cn("text-center leading-none transition-all duration-300", compact ? "py-2 text-[26px] sm:text-[32px]" : "mt-3 text-5xl sm:text-7xl")} style={MAST}>
-            The MP97 News
+            The 97 News
           </h1>
           <p className={cn("text-center text-[11px] italic text-muted-foreground", compact ? "hidden" : "mt-2 block")} style={SERIF}>
             “Todas as notícias que importam para o seu dia.”
