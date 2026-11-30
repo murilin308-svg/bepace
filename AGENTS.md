@@ -16,3 +16,4 @@
 
 - Define translucent surfaces and highlight colors in global semantic tokens; use shared layer utilities for card blur so all modules follow the same theme.
 - Keep sidebar groups in the shared app shell with route-aware expansion and individual links in icon-only mode, so every module remains accessible on desktop and mobile.
+- Calendar month and week views project the existing weekday-based recurring events without changing persistence; use the shared Shadcn Calendar for date selection and shared mutations for editing.
