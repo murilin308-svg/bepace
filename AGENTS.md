@@ -15,3 +15,4 @@
 - Preserve existing persistence keys and internal chat IDs when renaming the brand; presentation changes must not discard saved conversations.
 
 - Define translucent surfaces and highlight colors in global semantic tokens; use shared layer utilities for card blur so all modules follow the same theme.
+- Keep sidebar groups in the shared app shell with route-aware expansion and individual links in icon-only mode, so every module remains accessible on desktop and mobile.
